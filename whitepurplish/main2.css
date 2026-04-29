@@ -1,0 +1,16 @@
+@layer base {
+  :root {
+    --text: #594f63;
+    --background: #f5f4fb;
+    --primary: #7c44c5;
+    --secondary: #e1c09a;
+    --accent: #978baa;
+  }
+  .dark {
+    --text: #a69cb0;
+    --background: #05040b;
+    --primary: #723abb;
+    --secondary: #66451e;
+    --accent: #605572;
+  }
+}
